@@ -2,7 +2,7 @@
 
 面向教室大屏 / 希沃一体机的单文件考试倒计时工具。零依赖、零安装，双击 `index.html` 即可离线运行，全部音频已内嵌在文件内。
 
-在线使用：<https://shimingzhi0017.github.io/exam-timer-web/>
+在线使用：<https://spike232139.github.io/exam-timer-web/>
 
 ## 特点
 
@@ -79,4 +79,4 @@
 
 ## 作者
 
-prx1995 · <https://github.com/shimingzhi0017>
+快乐的万宝路 · <https://github.com/spike232139>
